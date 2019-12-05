@@ -1,0 +1,16 @@
+DNS over TLS (DoT) and DNS over HTTPS (DoH) in a 4G/5G Networking Mobile Application as a set of TXT-FORMATTED FILES including packaging a complete ESMTP client with SASL authentication and TLS negotiation supported be recorded on memory card (MicroSD) or USB flash-drive be plugged in your electronic device
+
+NO NEED TO -
+
+(1) Download any mobile application that may contain hidden installation for malicious code-running files which you are never aware of”,
+
+(2) Change the application user-friendly “Settings” with no need to dive deeper in “how it works” by Reading Lengthy-Boring Manuals and Guides for How-To-Use Documentation.
+
+The alpha-version of “Tele-Java” concept-based application is an emulated and virtualized prototype that consists of a set of TXT-formatted and distributed JavaScript programming applets and networking-architecture utilities recorded on memory card (MicroSD) and/or USB flash drive (memory sticks).
+ “Tele-Java” is a brand new concept for creating mobile application be empowered with a wide-range presupposed user-oriented functionalities and basically designed for –
+(A)           Creating End-User’s predefined website integrated in dba-website and operated as infrastructure of Virtualized Network Functions in Virtual Machine Emulated Environment (Emulated Virtual Environment),
+(B)           Generating, collecting and managing DPP-COINS CRYPTO-ASSETS built for dba-website DPP-Wallet,
+(C)           Emitting and distributing of crypto-discounter tokens (PEG-Tokensand COIL-Tokens).
+
+MORE TO KNOW:
+https://dimanasusprophecy.blogspot.com/p/javascript-concept-based-application.html
